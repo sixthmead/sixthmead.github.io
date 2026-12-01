@@ -346,16 +346,12 @@
 /* 컴포넌트 목록 */
 .sb-kit { display: grid; gap: 0; }
 .sb-kit li {
-  display: grid;
-  grid-template-columns: 92px 1fr;
-  gap: 12px;
   padding: 14px 0;
   border-top: 1px solid var(--sb-line);
   font-size: var(--t-sm-r);
   line-height: 1.6;
 }
 .sb-kit li:last-child { border-bottom: 1px solid var(--sb-line); }
-.sb-kit code { font-family: var(--font-mono); font-size: var(--t-caption-r); color: var(--sb-red); padding-top: 2px; }
 .sb-kit b { display: block; font-weight: 700; }
 .sb-kit span { color: var(--sb-muted); word-break: keep-all; }
 
@@ -483,7 +479,7 @@
 .sb-wall-col { flex: 0 0 43%; align-self: flex-start; display: grid; gap: 12px; padding: 12px 0; will-change: transform; }
 .sb-wall-col img { display: block; width: 100%; height: auto; border-radius: clamp(10px, 1.4vw, 20px); background: #fff; }
 
-/* 02 요약 카드 (Figma KRC0018 비율 그대로) */
+/* 02 요약 카드 (Figma 비율 그대로) */
 .sb-bento { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 64px; }
 .sb-bento li { position: relative; overflow: hidden; border-radius: var(--sb-r); aspect-ratio: 4 / 5; color: #fff; background: var(--sb-ink); }
 .sb-bento .sb-bento-b { aspect-ratio: 1; }
