@@ -793,24 +793,6 @@
 .lg-list b { font-weight: 500; }
 .lg-list span { color: var(--lg-muted); }
 
-.lg-launch {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 72px;
-  font-size: var(--t-body);
-  font-weight: 500;
-  border-bottom: 1px solid currentColor;
-  padding-bottom: 2px;
-}
-
-.lg-launch-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--lg-teal);
-}
-
 /* 다음 작업 영역도 같은 바탕으로 이어지게 */
 .lg-theme .work-next { background: var(--lg-paper); }
 

@@ -26,3 +26,6 @@ _pdf_build/
 
 # 내 컴퓨터 전용 Claude 설정 (미리보기 서버 경로 등)
 .claude/
+
+# Claude 작업 지침 (컴퓨터에만 보관, 공개 저장소에는 안 올림)
+CLAUDE.md

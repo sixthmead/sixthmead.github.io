@@ -280,3 +280,8 @@
 
 /* ---------- 화면 모음 띠 배경: 브랜드 보라(#6432AF)보다 한 단계 어둡게 (Violet-800) ---------- */
 .gdz-theme .gm-wall { background: var(--gm-green-d); }
+
+/* '동작 줄이기'를 켠 사용자: 보라색 점 깜빡임도 끔 (공통 규칙보다 이 선택자가 더 강해서 따로 적음) */
+@media (prefers-reduced-motion: reduce) {
+  .gdz-theme .gm-dot { animation: none; }
+}

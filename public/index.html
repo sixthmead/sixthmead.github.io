@@ -91,8 +91,6 @@
       <!-- 가운데: 데스크톱 전용 가로 메뉴 (밑줄이 기본으로 보이는 reversed 스타일) -->
       <nav class="desktop-nav" aria-label="주요 메뉴">
         <ul>
-          <!-- Services: 잠시 숨김. 다시 쓰려면 hidden 속성만 지우면 됨 -->
-          <li hidden><a href="#services" class="text-link text-link--reversed"><span class="text-link-label">Services</span></a></li>
           <!-- Works: 작업 목록 페이지(work/index.html)로 이동. 메인의 Works 섹션은 히어로 버튼·스크롤로 이동 -->
           <li><a href="work/index.html" class="text-link text-link--reversed"><span class="text-link-label">Works</span></a></li>
           <li><a href="about.html" class="text-link text-link--reversed"><span class="text-link-label">About</span></a></li>
@@ -127,9 +125,6 @@
       <nav aria-label="모바일 메뉴">
         <ul class="menu-list">
           <!-- --i : 순서대로 하나씩 올라오게 하는 지연 순번 -->
-          <!-- Services: 잠시 숨김. 다시 쓰려면 hidden 을 지우고
-               번호와 --i 를 원래대로 되돌리면 됨 (Services 01, Works 02, About 03, Contact 04 / --i 0~3) -->
-          <li style="--i: 0" hidden><a href="#services"><span class="num">01</span> Services</a></li>
           <li style="--i: 0"><a href="work/index.html"><span class="num">01</span> Works</a></li>
           <li style="--i: 1"><a href="about.html"><span class="num">02</span> About</a></li>
           <!-- Contact 메뉴는 잠시 숨김 (다시 보이려면 아래 li 의 hidden 을 지우면 됨) -->
@@ -147,10 +142,10 @@
         </a>
         <div class="menu-meta">
           <a href="mailto:sixthmead@me.com" class="text-link"><span class="text-link-label">sixthmead@me.com</span></a>
-          <ul class="menu-sns">
+          <!-- SNS: 주소가 아직 없어서 숨김. href="#" 를 실제 주소로 바꾼 뒤 hidden 을 지우면 보임 -->
+          <ul class="menu-sns" hidden>
             <li><a href="#" target="_blank" rel="noopener" class="text-link"><span class="text-link-label">Instagram</span></a></li>
             <li><a href="#" target="_blank" rel="noopener" class="text-link"><span class="text-link-label">LinkedIn</span></a></li>
-            <li><a href="#" target="_blank" rel="noopener" class="text-link"><span class="text-link-label">GitHub</span></a></li>
           </ul>
         </div>
       </div>
@@ -202,7 +197,7 @@
         <div class="hero-bottom">
           <span>Based in Korea</span>
           <!-- ↓ 화살표: 마우스를 올리면 아래로 빠져나가고 위에서 새 화살표가 들어옴 -->
-          <!-- 서비스 섹션을 숨겨서 바로 아래 섹션(Works)으로 이동. 서비스를 다시 켜면 #services 로 되돌리기 -->
+          <!-- 아래 Works 섹션으로 이동 -->
           <a href="#works" class="text-link hero-scroll">
             <span class="text-link-label">Scroll down</span>
             <span class="text-link-icon text-link-icon--down" aria-hidden="true">
@@ -215,30 +210,6 @@
       </div>
     </section>
 
-    <!-- ========== (02) 서비스 3개 ========== -->
-    <!-- 잠시 숨김: 내용은 그대로 두고 hidden 속성으로만 가림. 다시 쓰려면 hidden 을 지우면 됨 -->
-    <section class="section services" id="services" hidden>
-      <div class="container">
-        <h4 class="section-label sec-title">Services</h4>
-        <ul class="service-list">
-          <li class="service-item">
-            <span class="num">01</span>
-            <h3>서비스 이름 1</h3>
-            <p>서비스에 대한 짧은 임시 설명입니다.</p>
-          </li>
-          <li class="service-item">
-            <span class="num">02</span>
-            <h3>서비스 이름 2</h3>
-            <p>서비스에 대한 짧은 임시 설명입니다.</p>
-          </li>
-          <li class="service-item">
-            <span class="num">03</span>
-            <h3>서비스 이름 3</h3>
-            <p>서비스에 대한 짧은 임시 설명입니다.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
 
     <!-- ========== (03) 대표 작업 4개 ========== -->
     <!-- 카드 클릭 시 work/ 폴더의 상세 페이지로 이동 (work/lg-energy-solution.html 등 프로젝트 영문명.html, 스타일은 css/work.css)
@@ -271,6 +242,19 @@
                 <li>Key Visual</li>
                 <li>Information Design</li>
                 <li>Responsive Design System</li>
+              </ul>
+            </div>
+          </a>
+          <a class="work-card" href="work/standbyme-2-max.html">
+            <div class="work-thumb"><img data-work-img="project-08:thumb" alt="" onerror="this.remove()"></div>
+            <div class="work-meta">
+              <p>Product Detail Page · 2026</p>
+              <h3>LG 스탠바이미 2 Max</h3>
+              <ul class="work-tags" aria-label="Services">
+                <li>PDP Design</li>
+                <li>Content Design</li>
+                <li>Generative AI Visual</li>
+                <li>Story Architecture</li>
               </ul>
             </div>
           </a>
@@ -330,53 +314,6 @@
       </div>
     </section>
 
-    <!-- ========== (04) 미션 ========== -->
-    <section class="section mission" id="mission" hidden> <!-- 지금은 숨김: hidden 을 지우면 다시 보임 -->
-      <div class="container">
-        <h4 class="section-label sec-title">Mission</h4>
-        <p class="mission-text">
-          내가 일하는 이유와 지향하는 가치를 담은 <em>임시 미션 문장</em>이 들어갑니다.
-        </p>
-      </div>
-    </section>
-
-    <!-- ========== (05) 강점 3개 ========== -->
-    <section class="section strengths" id="strengths" hidden> <!-- 지금은 숨김: hidden 을 지우면 다시 보임 -->
-      <div class="container">
-        <h4 class="section-label sec-title">Strengths</h4>
-        <ul class="strength-list">
-          <li class="strength-item">
-            <span class="num">01</span>
-            <h3>강점 1</h3>
-            <p>강점에 대한 임시 설명입니다.</p>
-          </li>
-          <li class="strength-item">
-            <span class="num">02</span>
-            <h3>강점 2</h3>
-            <p>강점에 대한 임시 설명입니다.</p>
-          </li>
-          <li class="strength-item">
-            <span class="num">03</span>
-            <h3>강점 3</h3>
-            <p>강점에 대한 임시 설명입니다.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ========== (06) 소개 ==========
-         About 페이지(about.html)로 분리해서 메인에서는 숨김. 다시 쓰려면 hidden 을 지우고
-         컨택트 번호를 (06) 으로 되돌리면 됨 -->
-    <section class="section about" id="about" hidden>
-      <div class="container about-inner">
-        <h4 class="section-label sec-title">About</h4>
-        <div class="about-photo"></div>
-        <div class="about-text">
-          <h2>안녕하세요, 임시 이름입니다.</h2>
-          <p>경력과 관심사, 일하는 방식을 소개하는 임시 문단입니다.</p>
-        </div>
-      </div>
-    </section>
 
     <!-- ========== (07) 컨택트 / SNS ========== -->
     <section class="section contact" id="contact">
@@ -454,8 +391,9 @@
             <li>메일 주시면 빠르게 회신드리겠습니다</li>
           </ul>
 
-          <!-- 3) SNS: 목적별로 묶음 (왼쪽 작은 라벨 + 링크). 주소는 href="#" 를 실제 주소로 바꾸기 -->
-          <dl class="contact-sns">
+          <!-- 3) SNS: 목적별로 묶음 (왼쪽 작은 라벨 + 링크)
+               주소가 아직 없어서 hidden 으로 숨김 → href="#" 를 실제 주소로 바꾼 뒤 hidden 을 지우면 보임 -->
+          <dl class="contact-sns" hidden>
             <div class="contact-sns-row">
               <dt>Work</dt>
               <dd><a href="#" target="_blank" rel="noopener" class="text-link"><span class="text-link-label">Behance</span></a></dd>

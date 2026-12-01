@@ -38,6 +38,10 @@ const WORK_IMAGES = {
     thumb: 'images/work/project-05/thumb.jpg',
     cover: 'images/work/project-05/cover.jpg',
   },
+  'project-08': {   // LG 스탠바이미 2 Max PDP
+    thumb: 'images/work/project-08/thumb.jpg',
+    cover: 'images/work/project-08/cover.jpg',
+  },
   'project-07': {
     thumb: 'images/work/project-07/thumb.jpg',
     cover: 'images/work/project-07/cover.jpg',

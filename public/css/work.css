@@ -283,6 +283,11 @@
   --gradient-accent: linear-gradient(120deg, #00A9C7 0%, #1D6FD0 55%, #1D3FBF 100%);
 }
 
+.work-next-link[href="standbyme-2-max.html"] { /* LG 스탠바이미 2 Max */
+  --color-accent: #C77700;
+  --gradient-accent: linear-gradient(120deg, #FFC400 0%, #FFA800 55%, #F07F00 100%);
+}
+
 .work-next-title {
   font-size: var(--t-display);
   font-weight: 700; /* 큰 제목 굵기 통일 */

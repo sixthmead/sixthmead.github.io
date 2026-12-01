@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LG 스탠바이미 2 Max PDP — Atomik</title>
+  <meta name="description" content="LG.com 스탠바이미 2 Max 제품 상세 페이지(PDP) 디자인 · 생성형 AI 라이프스타일 비주얼 — UI/UX Designer Yi Jinkwang">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <!-- Montserrat 웹폰트: 사이트 영문 글꼴 (한글은 Pretendard) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+  <!-- 공통 → 상세 공통 → 이 작업 전용 순서 (뒤에 온 규칙이 덮어씀) -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/work.css">
+  <link rel="stylesheet" href="../css/work-sbm.css">
+  <link rel="stylesheet" href="../css/work-dock.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="work-page sb-theme">
+
+  <div class="page">
+
+  <!-- ========== 헤더 (메인과 같음, 링크만 ../index.html 로) ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="../index.html" class="logo" aria-label="Yi Jinkwang 홈"><img src="../images/logo.svg" alt="Yi Jinkwang" width="296" height="48"></a>
+        <p class="header-greeting">Hi! Nice to meet you :)</p>
+      </div>
+
+      <nav class="desktop-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="index.html" class="text-link text-link--reversed"><span class="text-link-label">Works</span></a></li>
+          <li><a href="../about.html" class="text-link text-link--reversed"><span class="text-link-label">About</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="../index.html#contact" class="text-link header-cta">
+          <span class="text-link-label">Contact</span>
+          <span class="text-link-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+            <svg viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+          </span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="메뉴 열기">
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== 전체 화면 메뉴 (모바일) ========== -->
+  <div class="site-menu" id="site-menu" aria-hidden="true">
+    <div class="container site-menu-inner">
+      <nav aria-label="모바일 메뉴">
+        <ul class="menu-list">
+          <li style="--i: 0"><a href="index.html"><span class="num">01</span> Works</a></li>
+          <li style="--i: 1"><a href="../about.html"><span class="num">02</span> About</a></li>
+          <li style="--i: 2" hidden><a href="../index.html#contact"><span class="num">03</span> Contact</a></li>
+        </ul>
+      </nav>
+      <div class="menu-footer" style="--i: 3">
+        <a href="../index.html#contact" class="arrow-link">
+          <span class="arrow-link-text">Contact</span>
+          <span class="arrow-link-circle" aria-hidden="true">
+            <svg class="arrow-link-icon" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+            <svg class="arrow-link-icon arrow-link-icon--next" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+          </span>
+        </a>
+        <div class="menu-meta">
+          <a href="mailto:sixthmead@me.com" class="text-link"><span class="text-link-label">sixthmead@me.com</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- =========================================================
+         LG 스탠바이미 2 Max PDP — 이미지 (images/work/project-08/)
+         - thumb.jpg / cover.jpg(=kv.jpg) : 썸네일 · 커버 (js/works-data.js)
+         - pdp-full.jpg   : PC PDP 전체 페이지 (Figma 1780 캔버스를 960 폭으로 줄여 이어 붙임)
+         - tab-*.jpg      : Max 스크린 탭 비교 모듈 (KRC0020) 두 상태
+         - life-*.jpg · battery.jpg · usability.jpg · use-*.jpg : 생성형 AI 기반 라이프스타일 장면
+         - heritage-*.jpg : 인테리어핏 챕터
+         - fun-* · sound-* · webos-* : 하프 이미지 모듈(KRC0021) 이미지
+         - stage/ : 노란 무대에 쓰는 Figma(StandbyME) 요소 — pdp-m* 모바일 PDP, reason-* 요약 카드
+         원본: Figma 'Untitled' › 32LX6BPGA (node 1-1335) — 1x 로 내보냄.
+         더 선명하게 하려면 같은 이름으로 2x 내보내 덮어쓰기
+         ========================================================= -->
+
+    <!-- ========== 01. 히어로 (상세 페이지 공통 구조 · 스타일은 work.css 12번) ========== -->
+    <section class="case-hero">
+      <div class="container case-hero-head">
+        <p class="case-eyebrow">LG Electronics — LG.com Product Detail Page</p>
+        <h1 class="case-title" data-split>LG 스탠바이미 2 Max</h1>
+        <p class="case-summary">
+          79cm 4K 화면을 들고 다니는 이동형 TV.
+          스펙을 나열하는 대신 제품이 놓인 하루의 장면으로 설득하도록,
+          생성형 AI 라이프스타일 비주얼과 LG.com PDP 전체 흐름을 디자인했습니다.
+        </p>
+      </div>
+
+      <figure class="case-cover">
+        <img data-work-img="project-08:cover" src="../images/work/project-08/kv.jpg" alt="밝은 거실 창가에 스탠드형으로 세워진 LG 스탠바이미 2 Max 키 비주얼">
+      </figure>
+
+      <div class="container case-meta">
+        <p class="section-label">About</p>
+        <dl class="case-facts">
+          <div><dt>Client</dt><dd>LG전자 LG Electronics</dd></div>
+          <div><dt>Role</dt><dd>PDP Design · Gen-AI Visual</dd></div>
+          <div><dt>Platform</dt><dd>LG.com PDP · PC 1780 Canvas</dd></div>
+          <div><dt>Scope</dt><dd><strong data-count="10">10</strong> Chapters</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div><dt>Live</dt><dd><a href="https://www.lge.co.kr/product/stan-by-me/32lx6bpga?modelId=MD10801828&amp;pdpType=PURCHASE&amp;pdpVer=A" target="_blank" rel="noopener">lge.co.kr ↗</a></dd></div>
+        </dl>
+        <div class="case-services">
+          <p class="case-services-title">Services</p>
+          <ul>
+            <li>PDP Design</li>
+            <li>Content Design</li>
+            <li>Generative AI Visual</li>
+            <li>Story Architecture</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 02. 개요 ========== -->
+    <section class="sb-section" id="overview" data-chapter="Overview">
+      <div class="container sb-split">
+        <h4 class="section-label sec-title"><span class="num">01</span> <span class="sec-dash">—</span> Overview</h4>
+        <div>
+          <p class="sb-statement" data-scrub data-key="8,9,10">
+            사용자는 79cm와 4K라는 숫자보다 그 화면이 내 방 어디에 놓이는지를 먼저 상상합니다.
+          </p>
+          <div class="sb-columns" data-reveal>
+            <div>
+              <h3 class="sb-col-title">Background</h3>
+              <p>스탠바이미 2 Max는 이동형 TV 라인업의 상위 모델로, 화면은 79cm로 커지고 4K 화질과 144Wh 배터리, 탈착형 스크린을 갖췄습니다. 기능이 많아진 만큼 PDP는 대화면 · 이동성 · 인테리어핏 · 다양한 공간 활용성이라는 네 가지 가치를 길을 잃지 않는 순서로 전달해야 했습니다.</p>
+            </div>
+            <div>
+              <h3 class="sb-col-title">My Part</h3>
+              <p>제품 특성과 라이프스타일을 효과적으로 전달하기 위해 생성형 AI로 제품 연출 이미지를 제작하고 PDP 디자인에 적용했습니다. 거실 · 침실 · 개인 작업공간처럼 실제 생활공간을 연상시키는 장면을 구축하고, LG.com 컴포넌트 위에서 10개 챕터의 흐름과 모듈 구성을 설계했습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 모바일 PDP 카드 벽: 스크롤하면 열마다 반대로 움직임 (work-sbm.js 7번) -->
+      <div class="container">
+        <div class="sb-stage sb-wall" data-wall>
+          <div class="sb-wall-col"><img src="../images/work/project-08/stage/pdp-m1.jpg" width="746" height="1232" alt="모바일 PDP: 제품 정보 영역" loading="lazy"><img src="../images/work/project-08/stage/pdp-m2.jpg" width="746" height="1080" alt="모바일 PDP: Max 스크린 카드" loading="lazy"><img src="../images/work/project-08/stage/pdp-m6.jpg" width="746" height="1356" alt="모바일 PDP: 인테리어 장면" loading="lazy"></div>
+          <div class="sb-wall-col"><img src="../images/work/project-08/stage/pdp-m3.jpg" width="750" height="1412" alt="모바일 PDP: 슈퍼 포터블 · 인테리어핏 카드" loading="lazy"><img src="../images/work/project-08/stage/pdp-m4.jpg" width="750" height="1608" alt="모바일 PDP: 4K 화질 탭" loading="lazy"></div>
+          <div class="sb-wall-col"><img src="../images/work/project-08/stage/pdp-m9.jpg" width="746" height="1406" alt="모바일 PDP: 키 비주얼 첫 화면" loading="lazy"><img src="../images/work/project-08/stage/pdp-m5.jpg" width="746" height="984" alt="모바일 PDP: 스마트 캠" loading="lazy"><img src="../images/work/project-08/stage/pdp-m7.jpg" width="746" height="1178" alt="모바일 PDP: 콘텐츠 스트리밍" loading="lazy"></div>
+          <div class="sb-wall-col"><img src="../images/work/project-08/stage/pdp-m8.jpg" width="746" height="1504" alt="모바일 PDP: 무드메이커 · 갤러리" loading="lazy"><img src="../images/work/project-08/stage/pdp-m10.jpg" width="746" height="1862" alt="모바일 PDP: webOS 소개" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 03. 전략: 선택의 이유 ========== -->
+    <section class="sb-section sb-section--cream" id="strategy" data-chapter="Strategy">
+      <div class="container">
+        <header class="sb-head">
+          <h4 class="section-label sec-title"><span class="num">02</span> <span class="sec-dash">—</span> Strategy</h4>
+          <h2 class="sb-h2" data-reveal>스크롤 첫 화면에서<br><span class="sb-accent">사야 할 이유 네 가지.</span></h2>
+        </header>
+
+        <div class="sb-strategy">
+          <div data-reveal>
+            <p class="sb-text" style="margin-top:0">
+              PDP는 길고, 대부분의 사용자는 끝까지 내려가지 않습니다. 그래서 KV 바로 아래에 ‘선택의 이유를 한눈에’ 요약 모듈을 두고,
+              네 장의 카드가 그대로 본문 챕터의 목차가 되도록 구성했습니다. 위에서 이유를 고르고, 아래에서 근거를 확인하는 구조입니다.
+            </p>
+            <ol class="sb-pillars" style="margin-top:32px">
+              <li><span class="sb-mono">01</span><h3>Max 스크린</h3><p><em>79cm 대화면 · 4K UHD</em> — 탭 비교로 크기와 화질을 한 자리에서</p></li>
+              <li><span class="sb-mono">02</span><h3>슈퍼 포터블</h3><p><em>탈착 스크린 · 4시간 30분</em> — 장면 3컷으로 스탠드 · 벽 · 캠 활용</p></li>
+              <li><span class="sb-mono">03</span><h3>인테리어핏</h3><p><em>오리지널 디자인 · 무드메이커</em> — 제품을 오브제로 보여 주는 공간 컷</p></li>
+              <li><span class="sb-mono">04</span><h3>엔터테인먼트</h3><p><em>webOS 26 · 돌비 · 앱</em> — 즐길 거리를 레일형 카드로</p></li>
+            </ol>
+          </div>
+        </div>
+        <ul class="sb-bento" data-reveal>
+          <li class="sb-bento-a"><img src="../images/work/project-08/stage/reason-max.jpg" width="561" height="840" alt="QHD와 4K UHD 화질을 반으로 나눠 비교한 이미지" loading="lazy"><div><p>79cm로 더 커진 화면,<br>4K UHD로 더 또렷해진 화질</p><h3>Max 스크린</h3></div></li>
+          <li class="sb-bento-b"><img src="../images/work/project-08/stage/reason-portable.jpg" width="640" height="588" alt="어두운 배경 위 스탠바이미 2 Max 화면" loading="lazy"><div><p>최대 4시간 30분 무선 재생과<br>액세서리로 자유로운 이동</p><h3>슈퍼 포터블 스크린</h3></div></li>
+          <li class="sb-bento-c"><img src="../images/work/project-08/stage/reason-interior.jpg" width="327" height="408" alt="화면 색이 공간에 번진 거실" loading="lazy"><div><p>따라올 수 없는<br>오리지널만의 감성</p><h3>인테리어핏 디자인</h3></div></li>
+          <li class="sb-bento-d"><img src="../images/work/project-08/stage/reason-fun.jpg" width="1590" height="816" alt="보드게임이 띄워진 스크린" loading="lazy"><div><p>일상을 더 신나게, 즐거움으로 더 가득</p><h3>엔터테인먼트</h3></div></li>
+        </ul>
+        <p class="sb-cap"><b>KRC0018</b>요약 카드 모듈 — 카드 크기로 가치의 우선순위를 표현</p>
+      </div>
+    </section>
+
+    <!-- ========== 04. 페이지 구조: 스크롤 따라 움직이는 PDP ========== -->
+    <section class="sb-section sb-arch" id="architecture" data-chapter="Architecture" data-arch style="padding-bottom:0">
+      <div class="container">
+        <header class="sb-head sb-head--row" style="margin-bottom:0">
+          <div>
+            <h4 class="section-label sec-title"><span class="num">03</span> <span class="sec-dash">—</span> Story Architecture</h4>
+            <h2 class="sb-h2" data-reveal>22,526px를<br><span class="sb-accent">열 개의 장면으로.</span></h2>
+          </div>
+          <p class="sb-text" data-reveal>
+            PC 기준 2만 픽셀이 넘는 페이지를 ‘보고 → 들고 → 꾸미고 → 즐기고 → 비교하는’ 사용 순서대로 나눴습니다.
+            챕터마다 같은 머리말 · 제목 · 설명 · 이미지 · 고지 문법을 반복해, 어느 지점에서 들어와도 지금 무엇을 보고 있는지 알 수 있게 했습니다.
+            스크롤하면 실제 페이지가 함께 내려갑니다.
+          </p>
+        </header>
+      </div>
+
+      <div class="sb-arch-track">
+        <div class="sb-arch-stick">
+          <div class="container sb-arch-grid">
+            <ol class="sb-chapters" data-arch-list aria-label="PDP 챕터"></ol>
+            <div>
+              <div class="sb-arch-now" aria-live="polite">
+                <strong data-arch-now>Key Visual</strong>
+                <span class="sb-mono" data-arch-num>01 / 10</span>
+              </div>
+              <div class="sb-browser">
+                <div class="sb-browser-bar" aria-hidden="true">
+                  <span class="sb-browser-dots"><i></i><i></i><i></i></span>
+                </div>
+                <div class="sb-browser-view" tabindex="0" aria-label="스탠바이미 2 Max PDP 전체 페이지">
+                  <img src="../images/work/project-08/pdp-full.jpg" alt="LG.com 스탠바이미 2 Max PDP 전체 화면: 키 비주얼부터 선택의 이유, Max 스크린, 슈퍼 포터블, 인테리어핏, 편리한 사용성, Max 즐거움, 입체 사운드, webOS, 구성품과 비교표까지" loading="lazy" decoding="async">
+                  <span class="sb-browser-rail" aria-hidden="true"><i></i></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 05. 생성형 AI 라이프스타일 장면 ========== -->
+    <section class="sb-section" id="visual" data-chapter="AI Visual">
+      <div class="container">
+        <header class="sb-head sb-head--row">
+          <div>
+            <h4 class="section-label sec-title"><span class="num">04</span> <span class="sec-dash">—</span> Generative AI Visual</h4>
+            <h2 class="sb-h2" data-reveal>기능을 설명하는 컷이 아니라,<br><span class="sb-accent">기능이 쓰이는 장면.</span></h2>
+          </div>
+          <div data-reveal>
+            <p class="sb-text" style="margin-top:0">
+              ‘무빙휠 스탠드’라는 단어보다 거실에서 퍼팅 연습을 하며 화면을 옆으로 끌어오는 장면이 더 빨리 이해됩니다.
+              기능 하나마다 어울리는 공간과 사람, 하루의 순간을 먼저 정하고 생성형 AI로 장면을 만든 뒤, 제품을 정확하게 합성 · 보정했습니다.
+            </p>
+            <ol class="sb-principles" style="margin-top:28px">
+              <li><span class="sb-mono">01</span><div><h3>Feature → Moment</h3><p>기능을 ‘누가, 어디서, 언제’ 쓰는지로 바꿔 장면의 설계도를 먼저 씁니다.</p></div></li>
+              <li><span class="sb-mono">02</span><div><h3>Real Living Space</h3><p>거실 · 침실 · 작업공간처럼 실제 집을 연상시키는 빛과 소품으로 광고 같은 과장을 덜어냅니다.</p></div></li>
+              <li><span class="sb-mono">03</span><div><h3>Product is the Truth</h3><p>배경은 생성하되 제품의 비율 · 컬러 · 거치 방식은 실제와 같게 맞춰 신뢰를 지킵니다.</p></div></li>
+            </ol>
+          </div>
+        </header>
+
+        <div class="sb-scenes">
+          <article class="sb-scene sb-scene--wide" data-reveal>
+            <figure>
+              <div class="sb-img"><img src="../images/work/project-08/battery.jpg" alt="커튼 텐트 안 침대에서 가족이 스탠바이미 2 Max로 애니메이션을 보는 장면, 우측 상단에 최대 4시간 30분 배지" loading="lazy"></div>
+              <figcaption class="sb-scene-body">
+                <div class="sb-scene-tags"><span>4시간 30분 무선</span><span>아이 방</span><span>주말 밤</span></div>
+                <h3>콘센트가 없는 곳에서 더 빛나는 배터리</h3>
+                <p>전원선 없이 아이 방 텐트 안까지 들어간 화면. ‘144Wh’라는 숫자를 가족의 무비 나이트로 번역했습니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="sb-scene" data-reveal>
+            <figure>
+              <div class="sb-img sb-plate sb-plate--sage"><img src="../images/work/project-08/life-stand.jpg" alt="거실에서 시니어가 퍼팅 매트 위에서 연습하며 옆에 세운 스탠바이미 2 Max로 퍼팅 분석 화면을 보는 장면" loading="lazy"></div>
+              <figcaption>
+                <div class="sb-scene-tags"><span>무빙휠 스탠드</span><span>거실</span><span>취미 시간</span></div>
+                <h3>화면이 사람을 따라오는 거실</h3>
+                <p>퍼팅 분석 화면을 매트 옆으로 끌어온 시니어 사용자. 이동성과 각도 조절을 한 컷에 담았습니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="sb-scene sb-scene--offset" data-reveal style="--d: .08s">
+            <figure>
+              <div class="sb-img sb-plate sb-plate--purple"><img src="../images/work/project-08/life-wall.jpg" alt="침실 벽에 스트랩으로 걸린 스탠바이미 2 Max가 야경 아트를 띄우고, 침대에 앉은 여성이 바라보는 장면" loading="lazy"></div>
+              <figcaption>
+                <div class="sb-scene-tags"><span>벽걸이 스트랩</span><span>침실</span><span>잠들기 전</span></div>
+                <h3>TV를 끄면 액자가 되는 벽</h3>
+                <p>스트랩 거치를 침실의 아트 프레임으로 보여 주고, 따뜻한 조명으로 무드메이커 기능까지 암시했습니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="sb-scene" data-reveal>
+            <figure>
+              <div class="sb-img sb-plate sb-plate--sand"><img src="../images/work/project-08/use-voice.jpg" alt="욕실 거울 옆 스탠바이미에 'Hi, LG~'라고 말하는 장면" loading="lazy"></div>
+              <figcaption>
+                <div class="sb-scene-tags"><span>원거리 음성 인식</span><span>욕실</span><span>출근 준비</span></div>
+                <h3>두 손이 바쁜 아침</h3>
+                <p>머리를 말리며 ‘하이 엘지’. 손을 쓸 수 없는 상황을 골라 음성 인식의 필요를 자연스럽게 보여 줍니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="sb-scene sb-scene--offset" data-reveal style="--d: .08s">
+            <figure>
+              <div class="sb-img sb-plate sb-plate--yellow"><img src="../images/work/project-08/use-touch.jpg" alt="바닥에 눕혀 둔 스크린을 아이가 손가락으로 터치하며 그림책 앱을 보는 장면" loading="lazy"></div>
+              <figcaption>
+                <div class="sb-scene-tags"><span>풀터치 스크린</span><span>거실 바닥</span><span>아이와 놀이</span></div>
+                <h3>리모컨을 모르는 아이도</h3>
+                <p>눕혀 둔 화면을 태블릿처럼 만지는 아이. ‘누구나 쉽게’라는 메시지를 가장 어린 사용자로 증명했습니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="sb-scene sb-scene--wide" data-reveal>
+            <figure>
+              <div class="sb-img"><img src="../images/work/project-08/usability.jpg" alt="왼쪽은 노트북과 케이블로 연결해 패션 디자인 작업을 띄운 스크린, 오른쪽은 스마트폰 영상을 미러링한 스탠드형 스크린" loading="lazy"></div>
+              <figcaption class="sb-scene-body">
+                <div class="sb-scene-tags"><span>미러링 · HDMI · USB</span><span>작업공간</span><span>일과 휴식</span></div>
+                <h3>작업대 위의 두 번째 모니터, 소파 앞의 큰 스마트폰</h3>
+                <p>같은 연결 기능을 일하는 장면과 쉬는 장면으로 나란히 배치해, 사용자가 자신의 쓰임새를 고를 수 있게 했습니다.</p>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 06. 모듈 시스템 ========== -->
+    <section class="sb-section sb-section--cream" id="modules" data-chapter="Modules">
+      <div class="container">
+        <header class="sb-head sb-head--row">
+          <div>
+            <h4 class="section-label sec-title"><span class="num">05</span> <span class="sec-dash">—</span> Module System</h4>
+            <h2 class="sb-h2" data-reveal>같은 컴포넌트,<br><span class="sb-accent">다른 이야기.</span></h2>
+          </div>
+          <p class="sb-text" data-reveal>
+            LG.com 디자인 시스템(KRC 컴포넌트) 위에서 작업했습니다. 새 모듈을 만들기보다 정보의 성격에 맞는 컴포넌트를 고르고,
+            이미지와 문장의 밀도를 조절해 챕터마다 다른 리듬을 만들었습니다.
+          </p>
+        </header>
+
+        <div class="sb-modules">
+          <div class="sb-tabdemo" data-tabdemo data-reveal>
+            <div class="sb-tabdemo-tabs" role="tablist" aria-label="Max 스크린 탭 비교">
+              <button type="button" role="tab" aria-selected="true" aria-controls="sb-tab-panel">UHD 디스플레이</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="sb-tab-panel" tabindex="-1">79cm 대화면</button>
+            </div>
+            <div class="sb-tabdemo-stage" id="sb-tab-panel" role="tabpanel">
+              <img data-tab-img class="is-on" src="../images/work/project-08/tab-uhd.jpg" alt="UHD 디스플레이 탭: 선명한 디테일의 4K 화질, QHD와 4K UHD를 반으로 나눠 비교한 이미지" loading="lazy">
+              <img data-tab-img src="../images/work/project-08/tab-80cm.jpg" alt="80cm 대화면 탭: 68cm 화면 위에 약 80cm 화면 크기를 겹쳐 보여 주는 비교 이미지" loading="lazy">
+            </div>
+            <p class="sb-cap"><b>KRC0020 · Tab</b>화질과 크기, 두 가지 비교 포인트를 한 영역에서 전환 — 각 탭이 하나의 비교만 하도록 분할 화면 · 크기 오버레이로 시각 문법을 나눴습니다.</p>
+          </div>
+
+          <div class="sb-kit-wrap" data-reveal style="--d: .1s">
+            <h3 class="sb-col-title">Component Kit</h3>
+            <ul class="sb-kit">
+              <li><code>KRC1100</code><div><b>Key Visual</b><span>제품명 · 한 줄 카피 · 라이프스타일 컷</span></div></li>
+              <li><code>KRC0018</code><div><b>Summary Cards</b><span>선택의 이유 — 본문 챕터로 이어지는 목차</span></div></li>
+              <li><code>KRC0000</code><div><b>Chapter Header</b><span>머리말 · 제목 · 설명의 3단 위계</span></div></li>
+              <li><code>KRC0020</code><div><b>Tab</b><span>같은 자리에서 비교 포인트 전환</span></div></li>
+              <li><code>KRC0021</code><div><b>Half Image</b><span>2단 카드로 기능 두 개를 나란히</span></div></li>
+              <li><code>KRC0035</code><div><b>Image + Text</b><span>무드메이커 · Gallery+ 지그재그 배치</span></div></li>
+              <li><code>KRC0025</code><div><b>Disclaimer</b><span>접고 펼치는 고지 — 본문의 흐름은 지키고 법적 정보는 빠짐없이</span></div></li>
+              <li><code>Table</code><div><b>Spec Compare</b><span>구성품 · 모델 비교 표</span></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sb-portable">
+          <figure data-reveal>
+            <div class="sb-img"><img src="../images/work/project-08/portable.jpg" alt="어두운 배경에서 스탠드 암에서 분리되는 스탠바이미 2 Max 스크린" loading="lazy"></div>
+            <figcaption class="sb-cap"><b>Super Portable</b>스탠드 암에서 분리되는 스크린 — 챕터를 여는 제품 단독 컷</figcaption>
+          </figure>
+          <div class="sb-features">
+            <div class="sb-feature" data-reveal>
+              <div>
+                <span class="sb-mono">Zigzag Feature Rows</span>
+                <h3>제품 단독 컷 → 장면 컷 → 디테일 컷</h3>
+                <p>챕터 첫 컷은 배경을 지운 제품 단독 컷으로 탈착 구조를 먼저 이해시키고, 무빙휠 스탠드 · 벽걸이 스트랩은 앞의 생활 장면으로,
+                  스마트 캠 같은 액세서리는 배경을 흐린 클로즈업으로 풀었습니다. 텍스트와 이미지의 좌우를 번갈아 두어 긴 기능 나열에도 시선이 지그재그로 흐르고,
+                  설명은 세 줄 안으로 제한해 장면이 나머지를 말하게 했습니다.</p>
+              </div>
+              <figure>
+                <div class="sb-img"><img src="../images/work/project-08/life-cam.jpg" alt="스크린 상단에 부착된 화이트 스마트 캠 클로즈업" loading="lazy"></div>
+                <figcaption class="sb-cap"><b>Smart Cam</b>렌즈 덮개 같은 작은 디테일이 보이도록 거리를 좁힌 액세서리 컷</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 07. 인테리어핏 ========== -->
+    <section class="sb-section" id="interior" data-chapter="Interior Fit">
+      <div class="container">
+        <header class="sb-head sb-head--row">
+          <div>
+            <h4 class="section-label sec-title"><span class="num">06</span> <span class="sec-dash">—</span> Interior Fit</h4>
+            <h2 class="sb-h2" data-reveal>가전이 아니라<br><span class="sb-accent">하나의 소품처럼.</span></h2>
+          </div>
+          <p class="sb-text" data-reveal>
+            인테리어핏 챕터는 정보보다 감도가 먼저입니다. 화면 속 콘텐츠의 색이 공간의 빛으로 번지도록 연출하고,
+            크림 · 머스터드 · 세이지처럼 제품 바디와 어울리는 웜톤 공간을 골라 ‘어디에 두어도 어울린다’를 색으로 말했습니다.
+          </p>
+        </header>
+
+        <div class="sb-interior">
+          <figure class="sb-img sb-img--hero" data-reveal>
+            <img src="../images/work/project-08/heritage-main.jpg" alt="음악 플레이어 화면의 색이 벽과 천장에 오로라처럼 번지는 거실, 턴테이블 옆에 선 스탠바이미 2 Max" loading="lazy">
+          </figure>
+          <div class="sb-interior-row">
+            <figure class="sb-img" data-reveal><img src="../images/work/project-08/heritage-wall-a.jpg" alt="밝은 거실 소파 위 벽에 스트랩으로 걸린 스크린이 창문 풍경을 띄운 장면" loading="lazy"></figure>
+            <figure class="sb-img" data-reveal style="--d: .08s"><img src="../images/work/project-08/heritage-wall-b.jpg" alt="머스터드 컬러 벽에 걸린 스크린이 바다가 보이는 창을 띄운 장면" loading="lazy"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 08. 엔터테인먼트 (어두운 챕터) ========== -->
+    <section class="sb-section sb-night" id="entertainment" data-chapter="Entertainment" data-dark>
+      <div class="container">
+        <header class="sb-head sb-head--row">
+          <div>
+            <h4 class="section-label sec-title"><span class="num">07</span> <span class="sec-dash">—</span> Entertainment</h4>
+            <h2 class="sb-h2" data-reveal>즐길 거리는<br><span class="sb-accent">넘겨 보듯 가볍게.</span></h2>
+          </div>
+          <p class="sb-text" data-reveal>
+            Max 즐거움 · 입체 사운드 · webOS 세 챕터는 기능 수가 가장 많은 구간입니다. 모두 같은 2단 하프 이미지 카드로 통일해
+            ‘머리말 · 두 줄 제목 · 두 줄 설명’ 밀도를 맞추고, 스캔하듯 빠르게 넘겨 볼 수 있게 했습니다.
+          </p>
+        </header>
+
+        <figure class="sb-fun" data-reveal><img src="../images/work/project-08/stage/reason-fun.jpg" width="1590" height="816" alt="보드게임이 띄워진 스탠바이미 2 Max와 양옆의 게임 화면" loading="lazy"></figure>
+
+        <div data-rail>
+          <ul class="sb-rail" aria-label="엔터테인먼트 기능 카드">
+            <li data-reveal style="--d: .1s"><div class="sb-img"><img src="../images/work/project-08/fun-ott.jpg" alt="침대 옆 스크린에 OTT 앱 아이콘이 떠 있는 장면" loading="lazy"></div><span class="sb-mono">Streaming</span><h3>터치 한 번으로 다채로운 시청 경험</h3><p>OTT 아이콘을 공간 위에 띄워 연출</p></li>
+            <li data-reveal style="--d: .15s"><div class="sb-img"><img src="../images/work/project-08/fun-buddy.jpg" alt="LG 버디 화면이 띄워진 스크린" loading="lazy"></div><span class="sb-mono">LG Buddy</span><h3>가족을 이어주는 LG 버디</h3><p>사진 · 영상을 대화면으로</p></li>
+            <li><div class="sb-img"><img src="../images/work/project-08/sound-surround.jpg" alt="저녁 거실에서 스크린으로 영화를 보는 장면" loading="lazy"></div><span class="sb-mono">Surround 11.1.2</span><h3>공간을 가득 채우는 사운드</h3><p>소리를 보여 주기 위해 넓은 공간과 저녁 빛을 선택</p></li>
+            <li><div class="sb-img"><img src="../images/work/project-08/sound-dolby.jpg" alt="어두운 방에서 영화를 보는 장면과 Dolby Vision, Dolby Atmos 로고" loading="lazy"></div><span class="sb-mono">Dolby Vision &amp; Atmos</span><h3>영상부터 사운드까지 돌비로</h3><p>로고는 이미지 안 하단에 — 인증은 조용히</p></li>
+            <li><div class="sb-img"><img src="../images/work/project-08/webos-26.jpg" alt="webOS 26 홈 화면과 OTT 앱 아이콘" loading="lazy"></div><span class="sb-mono">webOS 26</span><h3>원하는 콘텐츠에 빠르게 접속</h3><p>홈 화면과 앱 아이콘을 분리해 앞으로 띄움</p></li>
+            <li><div class="sb-img"><img src="../images/work/project-08/webos-renew.jpg" alt="webOS Re:New Program 로고" loading="lazy"></div><span class="sb-mono">webOS Re:New</span><h3>매년 업그레이드 되는 webOS</h3><p>브랜드 그래픽 한 장으로 약속을 전달</p></li>
+          </ul>
+          <div class="sb-rail-ctrl">
+            <button type="button" data-rail-prev aria-label="이전 카드"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button>
+            <button type="button" data-rail-next aria-label="다음 카드"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button>
+            <span class="sb-rail-bar" aria-hidden="true"><i></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 09. 결과 ========== -->
+    <section class="sb-section" id="outcome" data-chapter="Outcome">
+      <div class="container sb-split">
+        <h4 class="section-label sec-title"><span class="num">08</span> <span class="sec-dash">—</span> Outcome</h4>
+        <div>
+          <ol class="sb-outcome">
+            <li data-reveal>
+              <span class="sb-mono">01</span>
+              <h3>Scene-led PDP</h3>
+              <p>스펙 중심 상세 페이지를 ‘제품이 놓인 하루’의 장면 중심으로 바꿔, 기능을 읽기 전에 쓰임새를 먼저 상상하게 했습니다.</p>
+            </li>
+            <li data-reveal style="--d: .08s">
+              <span class="sb-mono">02</span>
+              <h3>AI in Production</h3>
+              <p>생성형 AI 장면을 실제 커머스 페이지에 쓸 수 있는 수준으로 다듬어, 공간 · 인물 · 시간대가 다양한 라이프스타일 비주얼 세트를 빠르게 확장했습니다.</p>
+            </li>
+            <li data-reveal style="--d: .16s">
+              <span class="sb-mono">03</span>
+              <h3>System-true Flow</h3>
+              <p>LG.com 컴포넌트를 그대로 쓰면서도 챕터별 리듬을 달리해, 운영 효율과 페이지의 몰입감을 함께 지켰습니다.</p>
+            </li>
+          </ol>
+          <!-- 실제 페이지 링크: 다른 작업 페이지와 같은 화살표 링크 -->
+          <p class="work-visit" style="margin-top: 72px" data-reveal>
+            <a href="https://www.lge.co.kr/product/stan-by-me/32lx6bpga?modelId=MD10801828&amp;pdpType=PURCHASE&amp;pdpVer=A" class="arrow-link" target="_blank" rel="noopener">
+              <span class="arrow-link-text">Visit lge.co.kr</span>
+              <span class="arrow-link-circle" aria-hidden="true">
+                <svg class="arrow-link-icon" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+                <svg class="arrow-link-icon arrow-link-icon--next" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+              </span>
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 다음 작업 ========== -->
+    <section class="section work-next">
+      <div class="container">
+        <h4 class="section-label sec-title">Next project</h4>
+        <a href="gut-morning.html" class="work-next-link">
+          <span class="work-next-title">GUT Morning</span>
+          <span class="arrow-link-circle" aria-hidden="true">
+            <svg class="arrow-link-icon" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+            <svg class="arrow-link-icon arrow-link-icon--next" viewBox="0 0 16 16"><path d="M4 12L12 4M5 4h7v7" /></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Atomik 6ixthmead</p>
+    </div>
+  </footer>
+
+  </div>
+  <!-- /.page -->
+
+  <script src="../js/works-data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/work-sbm.js"></script>
+  <script src="../js/work-dock.js"></script>
+  <script src="../js/logo-anim.js"></script>
+</body>
+</html>

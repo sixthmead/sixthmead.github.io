@@ -918,6 +918,8 @@ body.menu-open {
 /* 히어로 바로 아래라서 위쪽 구분선을 없앰 (히어로와 이어지게) */
 .works {
   border-top: none;
+  /* 히어로가 화면 한 장을 채우고 하단 줄로 끝나므로, 위 여백은 다른 섹션의 60% 만 */
+  padding-top: calc(var(--space-section) * 0.6);
 }
 
 .work-grid {
@@ -1088,13 +1090,14 @@ body.menu-open {
 
 /* 복사 버튼: 얇은 테두리 알약 모양 → 올리면 포인트색 테두리, 복사되면 그라데이션으로 채움 */
 .contact-copy {
-  padding: 8px 16px;
+  padding: 7px 12px;                /* 작은 알약 버튼 (약 59×30px) */
   border: 1px solid var(--color-line);
   border-radius: 999px;
   background: transparent;
   color: var(--color-text);
   font: inherit;
-  font-size: var(--t-sm);
+  font-size: var(--t-caption);      /* 13px */
+  line-height: 1;                   /* font: inherit 뒤에 와야 적용됨 */
   font-weight: 500;
   letter-spacing: -0.5px;
   cursor: pointer;
@@ -1483,7 +1486,6 @@ em, i, cite, dfn, var, address { font-style: normal; }
    - 원형 · 알약형 · 기기(폰 · 도어폰) 모양과 목업 안 작은 UI 부품(버튼 · 배지 · 칩)은 제외
    - 페이지마다 다른 값을 한 곳에서 덮어쓰므로 !important 사용 */
 @media (max-width: 767px) {
-  .work-thumb,
   .ab-service-media,
   .nl-matrix > li, .nl-ds-card, .nl-explode, .nl-kv-stage, .nl-proof-card, .nl-quote,
   .nl-scroller, .nl-tall-frame, .nl-swatch-hero,
@@ -1531,4 +1533,59 @@ h4.section-label.sec-title {
   color: var(--color-muted);
   white-space: nowrap;
   line-height: 1.2;
+}
+
+/* ---------- 모바일(~767px): 메인 Works 카드를 Works 목록과 같은 레이아웃으로 ----------
+   - 화면 폭 가득 · 카드끼리 붙음 · 글은 이미지 위 아래쪽에 흰색
+   - 수치는 works.css 2번(.works-item)과 같은 값 → 한쪽을 바꾸면 같이 바꾸기 */
+@media (max-width: 767px) {
+  .works .work-grid {
+    gap: 0;
+    margin: 0 calc(var(--space-gutter) * -1);   /* 좌우 여백을 넘어 화면 끝까지 */
+  }
+  .works .work-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    isolation: isolate;
+    overflow: hidden;
+    aspect-ratio: 375 / 346;
+    padding: var(--space-gutter);
+    color: #FFFFFF;
+  }
+  .works .work-thumb {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    margin: 0;
+    aspect-ratio: auto;
+    border-radius: 0;
+  }
+  .works .work-card:hover .work-thumb { transform: none; }  /* 붙은 카드라 줄어들면 틈이 보임 */
+  /* 아래쪽을 살짝 어둡게 → 밝은 사진 위에서도 흰 글씨가 읽힘 */
+  .works .work-card::after {
+    content: "";
+    position: absolute;
+    inset: 40% 0 0 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, rgba(10, 10, 10, 0), rgba(10, 10, 10, 0.45));
+    pointer-events: none;
+  }
+  .works .work-meta { display: block; width: 100%; }
+  .works .work-meta p { margin-bottom: 6px; color: inherit; opacity: 0.8; }
+  .works .work-meta h3 {
+    font-size: var(--t-h3);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    word-break: keep-all;
+  }
+  .works .work-tags { gap: 8px; margin-top: 14px; }
+  .works .work-tags li {
+    padding: 7px 10px;
+    border-color: #FFFFFF;
+    font-size: var(--t-caption-r);
+    line-height: 1.5;
+    color: inherit;
+  }
 }
