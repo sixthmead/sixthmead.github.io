@@ -9,11 +9,10 @@
   /* 색상 */
   --color-bg: #FFFFFF;        /* 배경: 흰색 */
   --color-text: #0A0A0A;      /* 본문: 거의 검정 */
-  /* 포인트: 로고 톤 시안 → 코랄 그라데이션 (가운데 짙은 회색) */
-  --color-accent-start: #1BD3E3;
-  --color-accent-end: #F56767;
-  --color-accent-mid: #5A5F62;   /* 가운데 짙은 회색 */
-  --gradient-accent: linear-gradient(135deg, var(--color-accent-start) 0%, var(--color-accent-mid) 50%, var(--color-accent-end) 100%);
+  /* 포인트: 로고 톤 코랄 → 시안 그라데이션 (코랄 27%·시안 20% 더 넓게) */
+  --color-accent-start: #F56767;
+  --color-accent-end: #1BD3E3;
+  --gradient-accent: linear-gradient(135deg, var(--color-accent-start) 0%, 63.5%, var(--color-accent-end) 80%);   /* 63.5%: 중심을 밀어 코랄 27% 더, 80~100%: 시안 단색으로 시안 20% 더 */
   --color-accent: #F56767;    /* 그라데이션을 못 쓰는 곳(테두리·아이콘·포커스)용 단색 (중간값은 회색이라 코랄 사용) */
   --color-muted: rgba(10, 10, 10, 0.55); /* 보조 텍스트 */
   --color-line: rgba(10, 10, 10, 0.12);  /* 구분선 */

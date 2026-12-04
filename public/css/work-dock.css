@@ -9,7 +9,7 @@
   --dock-ink: var(--color-text, #0A0A0A);
   --dock-accent: var(--color-accent, #F56767);
   --dock-accent-dark: #FFFFFF;
-  --dock-grad: var(--gradient-accent, linear-gradient(135deg, #1BD3E3, #5A5F62, #F56767));
+  --dock-grad: var(--gradient-accent, linear-gradient(135deg, #F56767, 63.5%, #1BD3E3 80%));
   --dock-ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   position: fixed;

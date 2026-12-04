@@ -29,13 +29,11 @@
     '  vec2 p=vec2(uv.x*res.x/res.y,uv.y);',     // 화면 비율을 맞춘 좌표 (무늬가 늘어나지 않게)
     '  float t=time*.18;',                         // 흐르는 속도
     '  vec3 white=vec3(1.);',
-    '  vec3 purple=vec3(.106,.827,.890);',         // #1BD3E3 (시안)
-    '  vec3 mid=vec3(.353,.373,.384);',            // #5A5F62 (짙은 회색)
-    '  vec3 pink=vec3(.961,.404,.404);',           // #F56767 (코랄)
-    // 1) 색: 보라와 핑크가 물결처럼 섞이고, 중간색이 한 겹 더 흐름
+    '  vec3 purple=vec3(.961,.404,.404);',         // #F56767 (코랄, 시작)
+    '  vec3 pink=vec3(.106,.827,.890);',           // #1BD3E3 (시안, 끝)
+    // 1) 색: 코랄과 시안이 물결처럼 섞임 (코랄 쪽이 더 넓음)
     '  float flow=sin(uv.x*5.+uv.y*3.+t)+.45*sin(uv.x*8.-uv.y*4.-t*.8);',
-    '  vec3 col=mix(purple,pink,ss(-1.,1.,flow));',
-    '  col=mix(col,mid,ss(-.4,.9,sin(uv.x*6.-uv.y*4.+t*.7))*.48);',
+    '  vec3 col=mix(purple,pink,ss(-.73,.87,flow));',   // 아래 경계 .27 밀어 코랄 더, 위 경계 .4 당겨 시안 더
     // 2) 진하기: 커다란 빛 덩어리가 천천히 떠다님
     '  float blob=sin(p.x*2.3+p.y*1.7+t*.9)+.6*sin(-p.x*1.4+p.y*3.1-t*.7);',
     '  float amount=ss(-1.2,1.6,blob);',
