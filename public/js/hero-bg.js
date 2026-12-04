@@ -29,9 +29,9 @@
     '  vec2 p=vec2(uv.x*res.x/res.y,uv.y);',     // 화면 비율을 맞춘 좌표 (무늬가 늘어나지 않게)
     '  float t=time*.18;',                         // 흐르는 속도
     '  vec3 white=vec3(1.);',
-    '  vec3 purple=vec3(.655,.278,.965);',         // #A747F6
-    '  vec3 mid=vec3(.765,.322,.796);',            // #C352CB
-    '  vec3 pink=vec3(.878,.369,.627);',           // #E05EA0
+    '  vec3 purple=vec3(.106,.827,.890);',         // #1BD3E3 (시안)
+    '  vec3 mid=vec3(.353,.373,.384);',            // #5A5F62 (짙은 회색)
+    '  vec3 pink=vec3(.961,.404,.404);',           // #F56767 (코랄)
     // 1) 색: 보라와 핑크가 물결처럼 섞이고, 중간색이 한 겹 더 흐름
     '  float flow=sin(uv.x*5.+uv.y*3.+t)+.45*sin(uv.x*8.-uv.y*4.-t*.8);',
     '  vec3 col=mix(purple,pink,ss(-1.,1.,flow));',
